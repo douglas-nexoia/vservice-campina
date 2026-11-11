@@ -1,7 +1,19 @@
 import { MapPin, Clock, Phone, Navigation } from 'lucide-react';
 import { TEL_LINK, DISPLAY_PHONE, reportarConversaoTelefone } from '../lib/conversions';
 
-const Location = () => {
+interface LocationProps {
+  city?: string;
+  description?: string;
+  neighborhoods?: string[];
+  mapUrl?: string;
+}
+
+const Location: React.FC<LocationProps> = ({
+  city = "Campina Grande – Paraíba, PB",
+  description = "Nossos técnicos realizam o atendimento direto no seu endereço em Campina Grande, atendendo residências e condomínios com agilidade.",
+  neighborhoods,
+  mapUrl = "https://www.google.com/maps/search/Campina+Grande+PB",
+}) => {
   const hours = [
     { day: 'Segunda', time: '08:30 – 12:00 / 13:30 – 18:30' },
     { day: 'Terça a Sexta', time: '08:30 – 12:00 / 13:30 – 18:00' },
@@ -34,8 +46,25 @@ const Location = () => {
                   <h3 className="text-white font-bold text-lg mb-1">Área de Atendimento</h3>
                   <p className="text-gray-300 leading-relaxed">
                     Atendimento em Domicílio<br />
-                    Campina Grande – Paraíba, PB
+                    {city}
                   </p>
+                  {neighborhoods && neighborhoods.length > 0 && (
+                    <div className="mt-4 pt-4 border-t border-white/10">
+                      <p className="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-2.5">
+                        Principais bairros atendidos:
+                      </p>
+                      <div className="flex flex-wrap gap-1.5">
+                        {neighborhoods.map((bairro) => (
+                          <span
+                            key={bairro}
+                            className="text-xs bg-white/5 border border-white/10 text-gray-300 px-2.5 py-1 rounded-lg"
+                          >
+                            {bairro}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  )}
                 </div>
               </div>
             </div>
@@ -91,10 +120,10 @@ const Location = () => {
             </div>
             <h3 className="text-white font-bold text-2xl mb-3">Atendimento Rápido!</h3>
             <p className="text-gray-400 mb-6 max-w-sm">
-              Nossos técnicos realizam o atendimento direto no seu endereço em Campina Grande, atendendo residências e condomínios com agilidade.
+              {description}
             </p>
             <a
-              href="https://www.google.com/maps/search/Campina+Grande+PB"
+              href={mapUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#FF6D00] hover:bg-[#E65100] text-white font-semibold px-6 py-3 rounded-xl transition-all hover:scale-105 shadow-lg shadow-orange-500/20"

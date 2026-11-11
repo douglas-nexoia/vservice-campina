@@ -35,7 +35,7 @@ export type ServiceType =
 
 export const WHATSAPP_MESSAGES: Record<ServiceType, string> = {
   home: "Olá! Vim pelo site, gostaria de um atendimento.",
-  lavaESeca: "Olá! Vim pelo site, gostaria de um atendimento para minha Lava e Seca.",
+  lavaESeca: "Olá! Vim pelo site, gostaria de um orçamento para conserto de Lava e Seca em João Pessoa.",
   lavaLoucas: "Olá! Vim pelo site, gostaria de um atendimento para minha Lava-Louças.",
   coifasComerciais: "Olá! Vim pelo site, gostaria de um atendimento para Coifa Comercial.",
   cooktop: "Olá! Vim pelo site, gostaria de um atendimento para meu Cooktop.",

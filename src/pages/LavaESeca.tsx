@@ -69,12 +69,12 @@ const LavaESeca = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   useEffect(() => {
-    document.title = "Conserto de Lava e Seca em Campina Grande | VService";
+    document.title = "Conserto de Lava e Seca em João Pessoa | VService";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute(
         "content",
-        "Assistência técnica especializada em Lava e Seca em Campina Grande. Samsung, LG, Midea, Electrolux e Brastemp. Garantia de 90 dias com peças originais."
+        "Assistência técnica especializada em Lava e Seca em João Pessoa e região. Samsung, LG, Midea, Electrolux e Brastemp. Garantia de 90 dias com peças originais."
       );
     }
   }, []);
@@ -121,7 +121,7 @@ const LavaESeca = () => {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#25D366]" />
               </span>
-              <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">Atendimento Hoje em Campina Grande</span>
+              <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">Atendimento Hoje em João Pessoa</span>
             </div>
 
             <h1 className="text-3xl xs:text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
@@ -130,7 +130,7 @@ const LavaESeca = () => {
             </h1>
 
             <p className="text-gray-300 text-base sm:text-lg mb-6 max-w-xl leading-relaxed">
-              Especialistas em manutenção de Lava e Seca. Atendimento rápido no seu endereço em Campina Grande com garantia e peças originais.
+              Especialistas em manutenção de Lava e Seca. Atendimento rápido no seu endereço em João Pessoa e Cabedelo com garantia e peças originais.
             </p>
 
             {/* Benefit badges — Scannability rápida em 0.5s */}
@@ -276,7 +276,23 @@ const LavaESeca = () => {
         </div>
       </section>
 
-      <Location />
+      <Location
+        city="João Pessoa e Cabedelo – Paraíba"
+        description="Nossos técnicos realizam o atendimento direto no seu endereço em João Pessoa e região metropolitana com agilidade."
+        neighborhoods={[
+          "Manaíra",
+          "Tambaú",
+          "Cabo Branco",
+          "Altiplano",
+          "Bessa",
+          "Jardim Oceania",
+          "Intermares",
+          "Miramar",
+          "Aeroclube",
+          "Estados"
+        ]}
+        mapUrl="https://www.google.com/maps/search/Joao+Pessoa+PB"
+      />
 
       {/* FAQ Section */}
       <section id="faq" className="py-12 sm:py-20 bg-[#F8F9FA]">
