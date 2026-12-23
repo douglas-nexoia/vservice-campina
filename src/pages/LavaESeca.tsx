@@ -14,13 +14,9 @@ import {
   DISPLAY_PHONE,
 } from '../lib/conversions';
 
-const laundryBrands = [
-  { name: 'Samsung', color: '#1428A0' },
-  { name: 'LG', color: '#A50034' },
-  { name: 'Midea', color: '#00A0E3' },
-  { name: 'Electrolux', color: '#041E42' },
-  { name: 'Brastemp', color: '#E30613' },
-];
+import { CAMPINA_NEIGHBORHOODS, LAUNDRY_BRANDS } from '../data/campina';
+
+const laundryBrands = LAUNDRY_BRANDS;
 
 const laundryServices = [
   {
@@ -49,7 +45,7 @@ const laundryServices = [
 const laundryFaq = [
   {
     question: 'Quanto tempo leva o diagnóstico e conserto?',
-    answer: 'Na maioria dos casos, o diagnóstico é feito no próprio local. Reparos comuns como troca de bombas, válvulas ou resistências são resolvidos em até 24h. Problemas de placas eletrônicas levam de 48h a 72h.',
+    answer: 'Na maioria dos casos, o diagnóstico é feito no próprio local. Agende sua visita pelo WhatsApp para atendimento rápido em Campina Grande.',
   },
   {
     question: 'Quais marcas vocês atendem?',
@@ -69,12 +65,12 @@ const LavaESeca = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   useEffect(() => {
-    document.title = "Conserto de Lava e Seca em João Pessoa | VService";
+    document.title = "Conserto de Lava e Seca em Campina Grande | VService";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute(
         "content",
-        "Assistência técnica especializada em Lava e Seca em João Pessoa e região. Samsung, LG, Midea, Electrolux e Brastemp. Garantia de 90 dias com peças originais."
+        "Conserto de Lava e Seca em Campina Grande. Samsung, LG, Electrolux, Brastemp e Midea. Atendimento rápido, peças originais e garantia de 90 dias."
       );
     }
   }, []);
@@ -121,25 +117,25 @@ const LavaESeca = () => {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#25D366]" />
               </span>
-              <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">Atendimento Hoje em João Pessoa</span>
+              <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">Campina Grande · PB</span>
             </div>
 
             <h1 className="text-3xl xs:text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
-              Sua Lava e Seca Parou?{" "}
-              <span className="text-[#FF6A00] font-extrabold">Consertamos Hoje.</span>
+              Conserto de Lava e Seca em{" "}
+              <span className="text-[#FF6A00] font-extrabold">Campina Grande</span>
             </h1>
 
             <p className="text-gray-300 text-base sm:text-lg mb-6 max-w-xl leading-relaxed">
-              Especialistas em manutenção de Lava e Seca. Atendimento rápido no seu endereço em João Pessoa e Cabedelo com garantia e peças originais.
+              Especialistas em manutenção de Lava e Seca Samsung, LG, Electrolux, Brastemp e Midea. Atendimento rápido no seu endereço em Campina Grande com garantia de 90 dias e peças originais.
             </p>
 
-            {/* Benefit badges — Scannability rápida em 0.5s */}
+            {/* Benefit badges */}
             <div className="flex flex-wrap gap-3 mb-8 text-xs sm:text-sm font-semibold text-white">
               <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
-                <CheckCircle size={16} className="text-[#FF6A00]" /> Garantia nos serviços
+                <CheckCircle size={16} className="text-[#FF6A00]" /> Garantia de 90 dias
               </span>
               <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
-                <Clock size={16} className="text-[#FF6A00]" /> Atendimento no mesmo dia
+                <Clock size={16} className="text-[#FF6A00]" /> Agende sua visita
               </span>
               <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
                 <ShieldCheck size={16} className="text-[#FF6A00]" /> Peças originais
@@ -277,21 +273,10 @@ const LavaESeca = () => {
       </section>
 
       <Location
-        city="João Pessoa e Cabedelo – Paraíba"
-        description="Nossos técnicos realizam o atendimento direto no seu endereço em João Pessoa e região metropolitana com agilidade."
-        neighborhoods={[
-          "Manaíra",
-          "Tambaú",
-          "Cabo Branco",
-          "Altiplano",
-          "Bessa",
-          "Jardim Oceania",
-          "Intermares",
-          "Miramar",
-          "Aeroclube",
-          "Estados"
-        ]}
-        mapUrl="https://www.google.com/maps/search/Joao+Pessoa+PB"
+        city="Campina Grande – Paraíba, PB"
+        description="Nossos técnicos realizam o atendimento direto no seu endereço em Campina Grande com agilidade."
+        neighborhoods={CAMPINA_NEIGHBORHOODS}
+        mapUrl="https://www.google.com/maps/search/Campina+Grande+PB"
       />
 
       {/* FAQ Section */}

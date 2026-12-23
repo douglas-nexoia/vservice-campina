@@ -13,10 +13,7 @@ interface FooterProps {
 }
 
 const Footer: React.FC<FooterProps> = ({ service = 'home' }) => {
-  const isLavaESeca = service === 'lavaESeca';
-  const areas = isLavaESeca
-    ? ['Manaíra e Tambaú', 'Cabo Branco e Altiplano', 'Bessa e Jardim Oceania', 'Intermares e Cabedelo']
-    : ['Campina Grande', 'João Pessoa (Projetos)', 'Queimadas', 'Lagoa Seca'];
+  const areas = ['Catolé', 'Mirante', 'Alto Branco', 'Prata e Centro', 'Bela Vista e Lauritzen'];
 
   return (
     <footer className="bg-[#121212] border-t border-white/10">
@@ -48,9 +45,7 @@ const Footer: React.FC<FooterProps> = ({ service = 'home' }) => {
               </div>
             </div>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
-              {isLavaESeca
-                ? 'Assistência técnica especializada em Lava e Seca em João Pessoa e região.'
-                : 'Manutenção especializada e instalação de Coifas, Cooktops e Fornos em Campina Grande e região.'}
+              Manutenção especializada e instalação de Máquinas de Lavar, Lava e Seca, Coifas e linha branca em Campina Grande/PB.
             </p>
           </div>
 
@@ -88,7 +83,7 @@ const Footer: React.FC<FooterProps> = ({ service = 'home' }) => {
                 <MapPin size={16} className="shrink-0 mt-0.5" />
                 <span>
                   Atendimento em Domicílio<br />
-                  {isLavaESeca ? 'João Pessoa e Cabedelo – Paraíba, PB' : 'Campina Grande – Paraíba, PB'}
+                  Campina Grande – Paraíba, PB
                 </span>
               </li>
             </ul>

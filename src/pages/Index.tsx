@@ -11,7 +11,7 @@ import WhatsAppFloat from '../components/WhatsAppFloat';
 
 const Index = () => {
   useEffect(() => {
-    document.title = "Instalação e Conserto de Cooktops, Fornos e Coifas em Campina Grande | VService";
+    document.title = "Máquina de Lavar, Lava e Seca e Coifas em Campina Grande | VService";
   }, []);
 
   return (

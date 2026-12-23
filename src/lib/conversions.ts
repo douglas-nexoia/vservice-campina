@@ -4,6 +4,7 @@
  * Conta Google Ads: 611-000-5915
  * Google Tag ID: AW-18313723104
  * Ação de Conversão WhatsApp: AW-18313723104/C7YaCOSj9NEcEOD51JxE
+ * Ação de Conversão Ligação: AW-18313723104/s_ZeCMby_tIdEOD51JxE
  * Endpoint OCT: https://hrobytuiaxoflsezgpce.supabase.co/functions/v1/registrar-clique-ads
  * Prefixo de Protocolo: VS (#VS-XXXX)
  */
@@ -17,6 +18,7 @@ export const TEL_LINK = "tel:+5583988891689";
 
 export const GOOGLE_ADS_ID = "AW-18313723104";
 export const GOOGLE_ADS_WHATSAPP_CONVERSION = "AW-18313723104/C7YaCOSj9NEcEOD51JxE";
+export const GOOGLE_ADS_PHONE_CONVERSION = "AW-18313723104/s_ZeCMby_tIdEOD51JxE";
 
 export const ENDPOINT_REGISTRO_CLIQUE =
   "https://hrobytuiaxoflsezgpce.supabase.co/functions/v1/registrar-clique-ads";
@@ -25,7 +27,10 @@ export const EMPRESA_PREFIX = "VS";
 
 export type ServiceType =
   | "home"
+  | "maquinaDeLavar"
   | "lavaESeca"
+  | "instalacaoCoifa"
+  | "consertoCoifa"
   | "lavaLoucas"
   | "coifasComerciais"
   | "cooktop"
@@ -34,14 +39,17 @@ export type ServiceType =
   | "geladeira";
 
 export const WHATSAPP_MESSAGES: Record<ServiceType, string> = {
-  home: "Olá! Vim pelo site, gostaria de um atendimento.",
-  lavaESeca: "Olá! Vim pelo site, gostaria de um orçamento para conserto de Lava e Seca em João Pessoa.",
+  home: "Olá! Vim pelo site, gostaria de um atendimento em Campina Grande.",
+  maquinaDeLavar: "Olá! Vim pelo site, gostaria de um atendimento para conserto de Máquina de Lavar em Campina Grande.",
+  lavaESeca: "Olá! Vim pelo site, gostaria de um atendimento para conserto de Lava e Seca em Campina Grande.",
+  instalacaoCoifa: "Olá! Vim pelo site, gostaria de um atendimento para instalação de Coifa em Campina Grande.",
+  consertoCoifa: "Olá! Vim pelo site, gostaria de um atendimento para conserto de Coifa em Campina Grande.",
   lavaLoucas: "Olá! Vim pelo site, gostaria de um atendimento para minha Lava-Louças.",
-  coifasComerciais: "Olá! Vim pelo site, gostaria de um atendimento para Coifa Comercial.",
-  cooktop: "Olá! Vim pelo site, gostaria de um atendimento para meu Cooktop.",
-  forno: "Olá! Vim pelo site, gostaria de um atendimento para meu Forno.",
-  coifa: "Olá! Vim pelo site, gostaria de um atendimento para minha Coifa.",
-  geladeira: "Olá! Vim pelo site, gostaria de um atendimento para minha Geladeira.",
+  coifasComerciais: "Olá! Vim pelo site, gostaria de um atendimento para Coifa Comercial em Campina Grande.",
+  cooktop: "Olá! Vim pelo site, gostaria de um atendimento para meu Cooktop em Campina Grande.",
+  forno: "Olá! Vim pelo site, gostaria de um atendimento para meu Forno em Campina Grande.",
+  coifa: "Olá! Vim pelo site, gostaria de um atendimento para minha Coifa em Campina Grande.",
+  geladeira: "Olá! Vim pelo site, gostaria de um atendimento para minha Geladeira em Campina Grande.",
 };
 
 export const DEFAULT_WHATSAPP_MESSAGE = WHATSAPP_MESSAGES.home;
@@ -235,7 +243,7 @@ export function reportarConversaoTelefone(): void {
   ) {
     try {
       (window as any).gtag("event", "conversion", {
-        send_to: GOOGLE_ADS_WHATSAPP_CONVERSION,
+        send_to: GOOGLE_ADS_PHONE_CONVERSION,
       });
     } catch {}
   }

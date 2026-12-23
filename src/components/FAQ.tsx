@@ -24,7 +24,7 @@ const faqData = [
   },
   {
     question: 'Atendem em quais cidades?',
-    answer: 'Atendemos em toda a cidade de Campina Grande (incluindo bairros e condomínios fechados) e regiões próximas. Para instalações completas de coifas e projetos de cocção especiais, atendemos também João Pessoa e região metropolitana mediante agendamento.',
+    answer: 'Atendemos em toda a cidade de Campina Grande (incluindo bairros e condomínios fechados) e regiões próximas mediante agendamento.',
   },
 ];
 

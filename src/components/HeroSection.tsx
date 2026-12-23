@@ -42,25 +42,25 @@ const HeroSection = () => {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-[#25D366]" />
             </span>
-            <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">Atendimento Hoje em Campina Grande</span>
+            <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">Atendimento em Campina Grande</span>
           </div>
 
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
-            Seu Cooktop Parou?{" "}
-            <span className="text-[#FF6A00] font-extrabold">A Gente Resolve Hoje.</span>
+            Máquina de Lavar, Lava e Seca e Coifas em{" "}
+            <span className="text-[#FF6A00] font-extrabold">Campina Grande.</span>
           </h1>
 
           <p className="text-gray-300 text-base sm:text-lg mb-6 max-w-xl leading-relaxed">
-            Assistência técnica especializada em cooktops, fornos e coifas em Campina Grande. Atendimento rápido no seu endereço com garantia real e peças originais.
+            Assistência técnica especializada em Máquina de Lavar, Lava e Seca, instalação e conserto de coifas residenciais e comerciais em Campina Grande. Atendimento rápido no seu endereço com garantia de 90 dias e peças originais.
           </p>
 
-          {/* Benefit badges — Scannability rápida em 0.5s */}
+          {/* Benefit badges */}
           <div className="flex flex-wrap gap-3 mb-8 text-xs sm:text-sm font-semibold text-white">
             <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
-              <CheckCircle size={16} className="text-[#FF6A00]" /> Garantia nos serviços
+              <CheckCircle size={16} className="text-[#FF6A00]" /> Garantia de 90 dias
             </span>
             <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
-              <Clock size={16} className="text-[#FF6A00]" /> Atendimento no mesmo dia
+              <Clock size={16} className="text-[#FF6A00]" /> Atendimento rápido
             </span>
             <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
               <ShieldCheck size={16} className="text-[#FF6A00]" /> Peças originais
@@ -92,7 +92,7 @@ const HeroSection = () => {
           </div>
           <p className="mt-5 flex items-center gap-2 text-sm font-medium text-gray-300">
             <CheckCircle size={16} className="text-[#25D366] flex-shrink-0" />
-            <span>Resposta em minutos. Sem compromisso.</span>
+            <span>Agende sua visita pelo WhatsApp.</span>
           </p>
         </div>
       </div>

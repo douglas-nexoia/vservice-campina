@@ -23,7 +23,10 @@ export default defineConfig(() => ({
     rollupOptions: {
       input: {
         main: path.resolve(__dirname, "index.html"),
+        "maquina-de-lavar": path.resolve(__dirname, "maquina-de-lavar.html"),
         "lava-e-seca": path.resolve(__dirname, "lava-e-seca.html"),
+        "instalacao-de-coifa": path.resolve(__dirname, "instalacao-de-coifa.html"),
+        "conserto-de-coifa": path.resolve(__dirname, "conserto-de-coifa.html"),
         "lava-loucas": path.resolve(__dirname, "lava-loucas.html"),
         "coifas-comerciais": path.resolve(__dirname, "coifas-comerciais.html"),
       },

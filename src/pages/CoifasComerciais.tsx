@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import Navbar from '../components/Navbar';
-import BrandStrip from '../components/BrandStrip';
 import TrustBadges from '../components/TrustBadges';
 import Location from '../components/Location';
+import { CAMPINA_NEIGHBORHOODS } from '../data/campina';
 import Footer from '../components/Footer';
 import WhatsAppFloat from '../components/WhatsAppFloat';
 import {
@@ -113,7 +113,7 @@ const b2bDifferentials = [
   {
     icon: Clock,
     title: 'Atendimento Comercial com Prioridade',
-    description: 'Sabemos que cozinha parada significa prejuízo e cancelamento de pedidos. Priorizamos chamados de restaurantes, padarias e hotéis com visita no mesmo dia.',
+    description: 'Sabemos que cozinha parada significa prejuízo e cancelamento de pedidos. Priorizamos chamados de restaurantes, padarias, lanchonetes e hotéis com atendimento rápido.',
   },
   {
     icon: FileText,
@@ -139,7 +139,7 @@ const commercialFaq = [
   },
   {
     question: 'A coifa está ligada, mas o ambiente continua cheio de fumaça e calor. O que pode ser?',
-    answer: 'Isso normalmente decorre de três fatores: filtros inerciais saturados de gordura impedindo a passagem de ar, motor com perda de rotação/correia frouxa ou duto subdimensionado/obstruído. Nossa equipe avalia a vazão e corrige o defeito no mesmo dia.',
+    answer: 'Isso normalmente decorre de três fatores: filtros inerciais saturados de gordura impedindo a passagem de ar, motor com perda de rotação/correia frouxa ou duto subdimensionado/obstruído. Nossa equipe avalia a vazão e orienta o reparo com agilidade.',
   },
   {
     question: 'Vocês realizam atendimento fora do horário de funcionamento do restaurante?',
@@ -159,7 +159,7 @@ const CoifasComerciais = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   useEffect(() => {
-    document.title = "Coifas Comerciais e Industriais em Campina Grande | VService";
+    document.title = "Coifas e Sistemas de Exaustão para Restaurantes em Campina Grande | VService";
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
       metaDesc.setAttribute(
@@ -213,17 +213,17 @@ const CoifasComerciais = () => {
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#25D366]" />
               </span>
               <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">
-                Linha Comercial & B2B • Atendimento Hoje
+                Linha Comercial • Campina Grande
               </span>
             </div>
 
             <h1 className="text-3xl xs:text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
-              Coifas Comerciais e Sistemas de Exaustão{" "}
-              <span className="text-[#FF6A00] font-extrabold">para a sua Empresa.</span>
+              Coifas e Sistemas de Exaustão para Restaurantes em{" "}
+              <span className="text-[#FF6A00] font-extrabold">Campina Grande</span>
             </h1>
 
             <p className="text-gray-300 text-base sm:text-lg mb-6 max-w-2xl leading-relaxed">
-              Manutenção especializada, instalação técnica e higienização profunda de coifas industriais em <strong>Campina Grande e região</strong>. Atendimento prioritário para <strong>restaurantes, padarias, hotéis, lanchonetes e cozinhas profissionais</strong>.
+              Manutenção, instalação e limpeza de exaustor e duto industrial em <strong>Campina Grande</strong>. Atendimento para <strong>restaurantes, lanchonetes, padarias e hotéis</strong>.
             </p>
 
             {/* Badges B2B */}
@@ -232,7 +232,7 @@ const CoifasComerciais = () => {
                 <CheckCircle size={16} className="text-[#FF6A00]" /> Emissão de Nota Fiscal (PJ)
               </span>
               <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
-                <Clock size={16} className="text-[#FF6A00]" /> Visita Técnica Prioritária
+                <Clock size={16} className="text-[#FF6A00]" /> Atendimento rápido
               </span>
               <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
                 <ShieldCheck size={16} className="text-[#FF6A00]" /> Garantia de 90 Dias
@@ -270,19 +270,6 @@ const CoifasComerciais = () => {
           </div>
         </div>
       </section>
-
-      {/* Commercial Brand Strip */}
-      <BrandStrip
-        title="Especialistas em Sistemas de Exaustão Comercial e Industrial"
-        brands={[
-          { name: 'Coifas de Inox', color: '#111111' },
-          { name: 'Dutos Modulares', color: '#333333' },
-          { name: 'Motores Blindados', color: '#0054A6' },
-          { name: 'Exaustores Centrífugos', color: '#E30613' },
-          { name: 'Filtros Inerciais', color: '#FF6D00' },
-          { name: 'Filtros Colmeia', color: '#25D366' },
-        ]}
-      />
 
       {/* Setores Atendidos (B2B) */}
       <section className="py-20 bg-white border-b border-gray-100">
@@ -381,7 +368,7 @@ const CoifasComerciais = () => {
                 A coifa do seu estabelecimento parou ou está com fumaça no salão?
               </h3>
               <p className="text-gray-300 text-base mb-8">
-                Fale agora com o nosso plantão técnico comercial no WhatsApp. Atendimento prioritário e orçamento rápido.
+                Fale agora com nossa equipe técnica comercial no WhatsApp. Agende sua visita e mantenha a cozinha em pleno funcionamento.
               </p>
               <a
                 href={getWhatsAppUrl('coifasComerciais')}
@@ -394,7 +381,7 @@ const CoifasComerciais = () => {
                 className="inline-flex items-center gap-3 bg-[#25D366] hover:bg-[#20BD5A] text-white font-extrabold text-lg uppercase tracking-wide px-8 py-4 rounded-xl transition-all hover:scale-105 shadow-xl shadow-green-500/25"
               >
                 <MessageCircle size={22} />
-                Chamar Plantão Comercial
+                Chamar Equipe Comercial
               </a>
             </div>
           </div>
@@ -438,7 +425,11 @@ const CoifasComerciais = () => {
 
       {/* Trust Badges & Location */}
       <TrustBadges />
-      <Location />
+      <Location
+        city="Campina Grande – Paraíba, PB"
+        description="Manutenção, instalação e limpeza de exaustor e duto industrial nos principais bairros de Campina Grande."
+        neighborhoods={CAMPINA_NEIGHBORHOODS}
+      />
 
       {/* FAQ Section */}
       <section id="faq" className="py-20 bg-white">

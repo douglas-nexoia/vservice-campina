@@ -1,6 +1,9 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Index from './pages/Index';
+import MaquinaDeLavar from './pages/MaquinaDeLavar';
 import LavaESeca from './pages/LavaESeca';
+import InstalacaoDeCoifa from './pages/InstalacaoDeCoifa';
+import ConsertoDeCoifa from './pages/ConsertoDeCoifa';
 import LavaLoucas from './pages/LavaLoucas';
 import CoifasComerciais from './pages/CoifasComerciais';
 import Links from './pages/Links';
@@ -10,7 +13,10 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Index />} />
+        <Route path="/maquina-de-lavar" element={<MaquinaDeLavar />} />
         <Route path="/lava-e-seca" element={<LavaESeca />} />
+        <Route path="/instalacao-de-coifa" element={<InstalacaoDeCoifa />} />
+        <Route path="/conserto-de-coifa" element={<ConsertoDeCoifa />} />
         <Route path="/lava-loucas" element={<LavaLoucas />} />
         <Route path="/lava-louca" element={<LavaLoucas />} />
         <Route path="/coifas-comerciais" element={<CoifasComerciais />} />

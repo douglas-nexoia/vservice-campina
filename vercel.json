@@ -1,6 +1,30 @@
 {
   "rewrites": [
     {
+      "source": "/maquina-de-lavar",
+      "destination": "/maquina-de-lavar.html"
+    },
+    {
+      "source": "/maquina-de-lavar/",
+      "destination": "/maquina-de-lavar.html"
+    },
+    {
+      "source": "/instalacao-de-coifa",
+      "destination": "/instalacao-de-coifa.html"
+    },
+    {
+      "source": "/instalacao-de-coifa/",
+      "destination": "/instalacao-de-coifa.html"
+    },
+    {
+      "source": "/conserto-de-coifa",
+      "destination": "/conserto-de-coifa.html"
+    },
+    {
+      "source": "/conserto-de-coifa/",
+      "destination": "/conserto-de-coifa.html"
+    },
+    {
       "source": "/lava-e-seca",
       "destination": "/lava-e-seca.html"
     },
