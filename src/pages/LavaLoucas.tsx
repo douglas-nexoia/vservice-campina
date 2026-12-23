@@ -54,7 +54,7 @@ const dishwasherFaq = [
   },
   {
     question: 'O que fazer se a lava-louças estiver com água parada no fundo?',
-    answer: 'Isso indica obstrução no filtro, bomba de drenagem travada ou mangueira de esgoto dobrada. Nossos técnicos resolvem esse problema no mesmo dia em seu endereço.',
+    answer: 'Isso indica obstrução no filtro, bomba de drenagem travada ou mangueira de esgoto dobrada. Agende sua visita para avaliação técnica e solução rápida em seu endereço.',
   },
   {
     question: 'Por que a lava-louças não está esquentando a água?',
@@ -62,7 +62,7 @@ const dishwasherFaq = [
   },
   {
     question: 'Quanto tempo dura o atendimento?',
-    answer: 'A visita técnica e o diagnóstico são realizados no próprio local. A maioria dos reparos de instalações ou trocas de bombas é concluída no mesmo dia.',
+    answer: 'A visita técnica e o diagnóstico são realizados no próprio local, com atendimento rápido e orçamento transparente antes de iniciar o serviço.',
   },
 ];
 
@@ -123,12 +123,12 @@ const LavaLoucas = () => {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#25D366] opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#25D366]" />
               </span>
-              <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">Atendimento Hoje em Campina Grande</span>
+              <span className="text-xs font-semibold text-gray-200 uppercase tracking-wider">Atendimento em Campina Grande</span>
             </div>
 
             <h1 className="text-3xl xs:text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
               Sua Lava-Louças Parou?{" "}
-              <span className="text-[#FF6A00] font-extrabold">A Gente Resolve Hoje.</span>
+              <span className="text-[#FF6A00] font-extrabold">Agende Sua Visita.</span>
             </h1>
 
             <p className="text-gray-300 text-base sm:text-lg mb-6 max-w-xl leading-relaxed">
@@ -141,7 +141,7 @@ const LavaLoucas = () => {
                 <CheckCircle size={16} className="text-[#FF6A00]" /> Garantia nos serviços
               </span>
               <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
-                <Clock size={16} className="text-[#FF6A00]" /> Atendimento no mesmo dia
+                <Clock size={16} className="text-[#FF6A00]" /> Atendimento rápido
               </span>
               <span className="inline-flex items-center gap-2 bg-white/10 px-3.5 py-2 rounded-xl border border-white/15 backdrop-blur-sm">
                 <ShieldCheck size={16} className="text-[#FF6A00]" /> Peças originais
